@@ -1,0 +1,18 @@
+{
+  "maChaine": "",
+  "chaines": [],
+  "themes": [],
+  "pays": {
+    "FR": "France",
+    "BE": "Belgique",
+    "CH": "Suisse",
+    "CA": "Canada",
+    "US": "États-Unis",
+    "GB": "Royaume-Uni",
+    "ES": "Espagne",
+    "DE": "Allemagne",
+    "BR": "Brésil",
+    "JP": "Japon"
+  },
+  "contact": ""
+}

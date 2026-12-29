@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Corbeau stats</title>
+<meta name="description" content="Les vidéos YouTube qui montent, celles qui ralentissent, et les chaînes derrière.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<link rel="icon" type="image/svg+xml" href="images/icone.svg">
+<link rel="stylesheet" href="style.css?v=1">
+<meta name="theme-color" content="#07050f">
+</head><body>
+<div class="app"><div class="cote">
+<a class="marque" href="#/"><span><svg class="corbeau" viewBox="0 0 640 560" aria-hidden="true"><path fill="#fff" d="M52 226l176-26 34 214-176 28z"/><path fill="none" stroke="#120a24" stroke-width="7" d="M84 316l138-20M89 344l138-20M93 372l138-20M98 400l90-13"/><path fill="#120a24" d="M8 268C70 196 160 166 256 172 296 82 390 38 482 74 590 116 640 226 640 350V560H262C300 504 312 446 284 392 250 372 238 344 236 318 160 318 84 304 8 268z"/><path fill="none" stroke="#fff" stroke-width="5" d="M26 268q120 22 236 8"/><path fill="#2c1a52" d="M640 300V560H372C452 520 500 440 512 340 556 400 600 380 640 300z"/><path fill="none" stroke="#120a24" stroke-width="7" d="M640 392q-70 30-104 110M640 460q-46 24-66 76"/><circle cx="388" cy="186" r="25" fill="#fff"/><circle cx="381" cy="186" r="12" fill="#120a24"/></svg></span>Corbeau stats</a>
+<nav aria-label="Principale">
+<a href="#/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-7H9v7H3z"/></svg>Vue d'ensemble</a>
+<a href="#/mouvements"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 20V5M3 9l4-4 4 4M17 4v15M13 15l4 4 4-4"/></svg>Hausses et baisses</a>
+<a href="#/classement"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20v-7h4v7M10 20V4h4v16M16 20v-11h4v11"/></svg>Classement</a>
+<a href="#/chaines"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-5 4-7 8-7s8 2 8 7"/></svg>Chaînes</a>
+<a href="#/ma-chaine"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM10 9.500v5l4.500-2.500z"/></svg>Ma chaîne</a>
+<a href="#/methode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7h.01"/></svg>Méthode</a>
+</nav>
+<div class="recents" id="cote-hausses"></div>
+</div>
+<div class="coeur">
+<form class="haut" id="recherche" role="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M16 16l5 5"/></svg><input name="q" type="search" aria-label="Rechercher une vidéo ou une chaîne" placeholder="Rechercher une vidéo ou une chaîne"><button>Chercher</button></form>
+<p class="verre bandeau" id="bandeau" hidden></p>
+<main id="page" tabindex="-1"><p>Chargement des relevés…</p></main>
+<footer><span id="maj"></span><a href="https://www.youtube.com/">Source : YouTube</a><a href="#/methode">Méthode et confidentialité</a><a href="https://www.youtube.com/t/terms">Conditions d'utilisation de YouTube</a><a href="https://policies.google.com/privacy">Confidentialité Google</a></footer>
+</div></div>
+<dialog id="fiche" aria-labelledby="fiche-titre"></dialog>
+<noscript>Ce site a besoin de JavaScript.</noscript>
+<script type="module" src="app.js?v=1"></script>
+</body></html>
